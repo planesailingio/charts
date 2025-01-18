@@ -1,0 +1,24 @@
+apiVersion: v1
+entries:
+  gocodehub:
+  - apiVersion: v2
+    appVersion: 0.1.0
+    description: A Helm chart to deploy your very own Microsoft VSCode marketplace
+      Gallery
+    digest: e2ab8402675810ccf55d6a9e209666e3e623f538b982b3dbb3ab18a051c1288f
+    name: gocodehub
+    type: application
+    urls:
+    - https://charts.planesailing.io/charts/gocodehub-0.1.0.tgz
+    version: 0.1.0
+  gotfhub:
+  - apiVersion: v2
+    appVersion: 1.21.0
+    description: A Helm chart to deploy your very own offline Terraform Registry that
+      supports both modules and providers
+    digest: c8ad0c7f9b233e8bde8262d6dfb11939f8012e80437796f6c2b320b1d9da5461
+    name: gotfhub
+    type: application
+    urls:
+    - https://charts.planesailing.io/charts/gotfhub-1.21.0.tgz
+    version: 1.21.0
